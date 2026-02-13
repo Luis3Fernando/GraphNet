@@ -58,7 +58,7 @@ npm run dev
 ## Live Demo
 You can try GraphNet online at the following link:
 
-https://graphnet.sysari.net/
+[https://graphnet.sysari.net/](https://luis3fernando.github.io/GraphNet/)
 
 Explore graph algorithms interactively and visualize their behavior in real-time!
 
